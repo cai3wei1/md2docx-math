@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+_pass1.docx
+_pass1.pdf
+example/_preview/
+.DS_Store
+Thumbs.db
+.venv/
